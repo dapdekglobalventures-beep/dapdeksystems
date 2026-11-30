@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className+=" js";setTimeout(function(){var r=document.querySelectorAll(".reveal");for(var i=0;i<r.length;i++)r[i].classList.add("in")},1500)</script>
 <title>POS Business in Nigeria: How to Keep Daily Records and Find Shortages Fast | DAPDEK</title>
 <meta name="description" content="A practical guide for Nigerian POS agents: morning float, recording every withdrawal and transfer, charges, and finding shortages at close of day with POS Agent Day Book.">
 <link rel="canonical" href="https://dapdekglobalventures-beep.github.io/dapdeksystems/blog/pos-agent-daily-records-shortages/">
@@ -215,10 +216,11 @@ footer{background:var(--char);color:#BCC2CA;padding:44px 0 0;font-size:14.5px}
 .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:60px;border:0;border-radius:12px;background:rgba(255,255,255,.16);color:#fff;font-size:40px;line-height:1;cursor:pointer}
 .lb-nav:hover{background:var(--red)}.lb-nav.prev{left:8px}.lb-nav.next{right:8px}.lb-nav[hidden]{display:none}
 /* reveal */
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
+/* reveal: only hidden when JS has run (html.js); site JS + a 1.5 s timer always add .in (30 Nov 2026) */
+html.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+html.js .reveal.in{opacity:1;transform:none}
 .card.reveal.in:hover,.sitecard.reveal.in:hover,.gcard.reveal.in:hover,.lcard.reveal.in:hover{transform:translateY(-4px)}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,html.js .reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 /* mobile nav */
 @media (max-width:959px){
   .burger{display:flex}.hdr-wa{display:none}
@@ -309,6 +311,9 @@ footer{background:var(--char);color:#BCC2CA;padding:44px 0 0;font-size:14.5px}
 .pshare{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;margin:0 0 20px}.post .pshare .pmeta{margin:0}
 .pshare-end{margin:30px 0 0;padding:16px 18px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.pshare-end p{margin:0;font-weight:700;color:var(--ink)}
 .dlshare{margin-top:14px}.dlsharerow{display:flex;justify-content:flex-end;margin-top:12px}.dlsharerow .share-btn{min-height:40px;padding:7px 14px;font-size:14px}
+
+.newlines{list-style:none;margin:0;padding:0;display:grid;gap:6px}.newlines li{display:flex;gap:8px;font-size:14px;color:var(--ink2);line-height:1.45}.newlines svg{width:18px;height:18px;flex:0 0 18px;color:var(--red);margin-top:1px}
+.price .ps s{color:var(--muted);font-weight:600}
 </style>
 </head>
 <body>
@@ -363,8 +368,8 @@ footer{background:var(--char);color:#BCC2CA;padding:44px 0 0;font-size:14.5px}
 <footer><div class="wrap fgrid">
   <div class="fcol about"><span class="flogo"><img src="../../assets/dapdek-logo.webp" alt="DAPDEK Global Ventures" width="531" height="232" loading="lazy"></span>
     <p>Simple, offline-first software for Nigerian businesses, churches, schools and associations.</p></div>
-  <div class="fcol"><h4>Software</h4><a href="../../#hotel-manager">Hotel Manager</a><a href="../../#medicore">MediCore Hospital Manager</a><a href="../../#alertguard">AlertGuard</a><a href="../../#pos-day-book">POS Agent Day Book</a><a href="../../#ajobook">AjoBook</a><a href="../../#dues-levies">Dues &amp; Levies Manager</a><a href="../../#church-manager">Church Manager</a><a href="../../#cbt">DAPDEK CBT</a><a href="../../#caresuite">CareSuite</a></div>
-  <div class="fcol"><h4>Blog</h4><a href="../../blog/how-to-spot-fake-bank-transfer-alerts-nigeria/">AlertGuard guide</a><a href="../../blog/pos-agent-daily-records-shortages/">POS Agent Day Book guide</a><a href="../../blog/how-to-run-ajo-esusu-group-without-quarrels/">AjoBook guide</a><a href="../../blog/how-to-collect-estate-dues-and-levies/">Dues &amp; Levies Manager guide</a><a href="../../blog/hotel-management-software-nigeria-guide/">Hotel Manager guide</a><a href="../../blog/hospital-records-software-emr-nigerian-clinics/">DAPDEK MediCore guide</a><a href="../../blog/cbt-software-for-schools-power-cuts/">DAPDEK CBT guide</a><a href="../../blog/church-management-software-nigeria/">Church Manager guide</a><a href="../../blog/">All articles</a></div>
+  <div class="fcol"><h4>Software</h4><a href="../../#hotel-manager">Hotel Manager</a><a href="../../#medicore">MediCore Hospital Manager</a><a href="../../#alertguard">AlertGuard</a><a href="../../#pos-day-book">POS Agent Day Book</a><a href="../../#ajobook">AjoBook</a><a href="../../#dues-levies">Dues &amp; Levies Manager</a><a href="../../#church-manager">Church Manager</a><a href="../../#bible-quiz">Bible Quiz</a><a href="../../#cbt">DAPDEK CBT</a><a href="../../#caresuite">CareSuite</a></div>
+  <div class="fcol"><h4>Blog</h4><a href="../../blog/how-to-spot-fake-bank-transfer-alerts-nigeria/">AlertGuard guide</a><a href="../../blog/pos-agent-daily-records-shortages/">POS Agent Day Book guide</a><a href="../../blog/how-to-run-ajo-esusu-group-without-quarrels/">AjoBook guide</a><a href="../../blog/how-to-collect-estate-dues-and-levies/">Dues &amp; Levies Manager guide</a><a href="../../blog/hotel-management-software-nigeria-guide/">Hotel Manager guide</a><a href="../../blog/hospital-records-software-emr-nigerian-clinics/">MediCore guide</a><a href="../../blog/cbt-software-for-schools-power-cuts/">CBT guide</a><a href="../../blog/church-management-software-nigeria/">Church Manager guide</a><a href="../../blog/teach-children-the-bible-at-home-screen-time/">Bible Quiz guide</a><a href="../../blog/">All articles</a></div>
   <div class="fcol"><h4>Contact</h4><a href="tel:+2348062273394">+234 806 227 3394</a><a href="mailto:dapdekglobalventures@gmail.com">dapdekglobalventures@gmail.com</a><span>Monday to Friday, 8am – 5pm</span><a href="https://www.instagram.com/dapdekglobal/" target="_blank" rel="noopener">Instagram @dapdekglobal</a></div>
 </div><div class="wrap fbot">&copy; 2026 DAPDEK Global Ventures &middot; Quality service &amp; prompt delivery!</div></footer>
 <a class="float" href="https://wa.me/2348062273394?text=Hello%20DAPDEK%2C%20I%27d%20like%20to%20know%20more%20about%20your%20software." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
