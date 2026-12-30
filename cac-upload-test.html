@@ -1,7 +1,0 @@
-<!doctype html><title>CAC upload test</title><h1 id="s">TESTING</h1>
-<script>
-window.addEventListener('message',function(ev){var o=ev.origin||'';var ok=o==='https://script.google.com'||o.endsWith('.script.googleusercontent.com')||o.endsWith('-script.googleusercontent.com');document.getElementById('s').textContent='MESSAGE origin='+o+' accepted='+ok+' data='+JSON.stringify(ev.data);});
-var f=document.createElement('form');f.method='POST';f.action='https://script.google.com/macros/s/AKfycbx3AXoS7HKOjRaCm9M3nOa3wq0qC1SlNblY6SlUkgcnYCT4mdcJuxftkMBz2FGUQcgb/exec';f.target='up';
-[['name','Muse-browser-test.txt'],['type','text/plain'],['data','Q0FDIGJyb3dzZXIgdGVzdA==']].forEach(function(p){var i=document.createElement('input');i.type='hidden';i.name=p[0];i.value=p[1];f.appendChild(i);});
-var fr=document.createElement('iframe');fr.name='up';document.body.appendChild(fr);document.body.appendChild(f);f.submit();
-</script>
